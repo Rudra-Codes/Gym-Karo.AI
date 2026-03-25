@@ -9,7 +9,7 @@ import cv2
 import os
 from PIL import Image
 
-os.environ['GEMINI_API_KEY'] = 'REMOVED'
+os.environ['GEMINI_API_KEY'] = "Your Gemini Key here"
 # load_dotenv()
 model_path = 'model/mediapipe/pose_landmarker_heavy.task'
 MODEL_PATH_RF = 'model/random forest/deadlift_rf.pkl'

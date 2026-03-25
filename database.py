@@ -1,6 +1,6 @@
 from pymongo import MongoClient
 
-uri = "REMOVED"
+uri = "Enter your databse url of mongodb"
 client = MongoClient(uri)
 
 # Database (created on first write)
